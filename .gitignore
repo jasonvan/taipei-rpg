@@ -1,0 +1,55 @@
+# Godot 4 generated/editor state
+.godot/
+**/.godot/
+
+# Godot platform/export artifacts
+android/
+**/android/
+exports/
+builds/
+dist/
+*.pck
+*.zip
+*.exe
+*.dmg
+*.app/
+*.apk
+*.aab
+*.ipa
+
+# Godot export credentials and local-only config
+export.cfg
+export_credentials.cfg
+*.keystore
+*.jks
+
+# Godot Mono/C# generated files
+.mono/
+**/.mono/
+data_*/
+mono_crash.*.json
+
+# Runtime/debug output
+*.log
+logs/
+user/
+user://
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+
+# IDE/editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
